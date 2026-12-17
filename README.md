@@ -51,29 +51,6 @@ Autores: Lucas Fanchin y Felipe Barotto
 └── platformio.ini
 ```
 
-## Instalación
-
-Requisitos: [Visual Studio Code](https://code.visualstudio.com/) con la extensión [PlatformIO](https://platformio.org/).
-
-1. Clonar el repositorio:
-   ```bash
-   git clone https://github.com/LuKyTa14/Sensor_Lluvia_WIFI.git
-   cd Sensor_Lluvia_WIFI
-   ```
-2. En `src/redes.cpp`, cargar el nombre y la clave de la red (2,4 GHz):
-   ```cpp
-   wifiMulti.addAP("TU_RED", "TU_CLAVE");
-   ```
-3. Crear un bot con [@BotFather](https://t.me/BotFather) y enviarle un mensaje desde cada cuenta que vaya a recibir avisos.
-4. En `src/telegram.cpp`, completar `TOKEN` y `CHAT_IDS`.
-5. Compilar, cargar y abrir el monitor serie (115200 baudios):
-   ```bash
-   pio run -t upload
-   pio device monitor
-   ```
-
-> **No subas tu token ni tus claves al repositorio.**
-
 ## Funcionamiento
 
 1. Al arrancar, se conecta al Wi-Fi con el LED azul encendido.
@@ -98,12 +75,6 @@ El umbral y el intervalo se cambian en `src/main.cpp` (`MUESTRAS_CONFIRMACION`, 
 - Los avisos que fallan no se reintentan.
 - La conexión HTTPS no valida el certificado del servidor (`setInsecure()`).
 
-## Mejoras futuras
-
-- Reconexión y reintento de avisos.
-- Credenciales en un archivo excluido del repositorio.
-- Validación del certificado TLS.
-- Estimar el tiempo de secado con una API meteorológica.
 
 ## Documentación
 
