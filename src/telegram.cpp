@@ -3,12 +3,12 @@
 #include <HTTPClient.h>
 
 // --- CREDENCIALES DE TELEGRAM ---
-const String TOKEN = "8374547757:AAGvL_1qpHme4DrYPBHDNf1xr3afkgqX7T8";
+const String TOKEN = "...";
 
 // --- LISTA DE CHAT IDs ---
 const String CHAT_IDS[] = {
-  "8835212494",       // Chat ID Fanchin
-  "5941966898",       // Chat ID Barotto
+  "...",       // Chat ID 1
+  "...",       // Chat ID 2
 };
 
 const int NUM_CHATS = sizeof(CHAT_IDS) / sizeof(CHAT_IDS[0]);
